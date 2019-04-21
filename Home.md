@@ -1,1 +1,1 @@
-Welcome to the android-learning wiki!
+* `Log.i(tag, msg)` use for log any debug for developer only
