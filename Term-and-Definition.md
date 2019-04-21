@@ -1,0 +1,1 @@
+* **View** is every element of the screen.
