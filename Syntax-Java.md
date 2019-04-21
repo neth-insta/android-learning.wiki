@@ -1,0 +1,1 @@
+* `Log.d("MainActivity", "Hello World"); `  log statements in your app code display messages in the Logcat pane.
