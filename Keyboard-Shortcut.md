@@ -1,0 +1,1 @@
+* Click `Alt + Enter` when you got any error in your code it will auto import require package for you
