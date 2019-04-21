@@ -1,6 +1,3 @@
-# Something might be useful
-* `Log.i(tag, msg)` use for log any debug for developer only
-* Click `Alt + Enter` when you got any error in your code it will auto import require package for you
 * If you use Android Studio as IDE no need to install Java JDK like Eclipse
 * Assume that you already installed `Android Studio` before run your app you have to install `android SDK` and `android AVD`
 * There is 4 building blocks of android
