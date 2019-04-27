@@ -10,7 +10,7 @@
    - Content provider
 * **Component**  all in app must be declared in `AndroidManifest.xml` if not your app might crash
 * **Activity** represent a single screen with a UI, activity(kotlin file) has layout(xml file) attached to it
-* **View** seem like componen or control to decide how the layout is form
+* **View** seem like component or control to decide how the layout is form
 
 
 Reference: https://www.youtube.com/watch?v=fcGZAZ30XNk&list=PLlxmoA0rQ-Lw5k_QCqVl3rsoJOnb_00UV&index=8
